@@ -1,0 +1,10 @@
+name: hermes-plugin-adaptive-effort
+kind: standalone
+version: 2.0.0
+description: >
+  Adaptive reasoning_effort — scores each user message for complexity and
+  injects the appropriate reasoning control per-turn. Supports Kimi K3,
+  GLM-5.2/4.5+, OpenAI GPT-5+, DeepSeek V4, Grok 4+, Gemini 2.5/3+, Qwen 3+.
+author: viz-A-viz
+license: MIT
+homepage: https://github.com/viz-A-viz/hermes-plugin-adaptive-effort

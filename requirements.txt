@@ -1,0 +1,6 @@
+# Only needed for MiniLM (lite) backend.
+# bge-m3 uses Ollama HTTP API (zero Python deps).
+# Heuristic scorer needs nothing.
+# If none of these are installed, the plugin auto-falls back to heuristic.
+sentence-transformers>=2.7.0  # optional: MiniLM backend
+numpy>=1.24.0                  # optional: MiniLM backend
